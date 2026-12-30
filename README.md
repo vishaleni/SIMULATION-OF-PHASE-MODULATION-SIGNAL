@@ -83,7 +83,7 @@ ylabel("Amplitude");
 <img width="1076" height="1599" alt="image" src="https://github.com/user-attachments/assets/4488eb09-81ae-43f0-9f17-68f3393c084c" />
 <img width="1370" height="1600" alt="image" src="https://github.com/user-attachments/assets/ad46a804-1a45-42c0-82b0-24c28d603849" />
 # MODEL GRAPH
-![Uploading image.png…]()
+
 
 
 # RESULT
